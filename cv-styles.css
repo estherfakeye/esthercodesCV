@@ -309,13 +309,15 @@ body {
 /* Print Styles */
 @media print {
   @page {
-    margin: 1cm;
+    margin: 0.6cm 0.8cm;
     size: A4;
   }
 
   body {
     background: white;
     padding: 0;
+    font-size: 0.78rem;
+    line-height: 1.4;
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
@@ -327,12 +329,73 @@ body {
   .card {
     box-shadow: none;
     border: none;
-    margin-bottom: 1rem;
+    margin-bottom: 0.4rem;
+    padding: 0.6rem 0.8rem;
     page-break-inside: avoid;
   }
 
+  .header-card {
+    padding: 0.6rem 0.8rem;
+  }
+
+  .main-title {
+    font-size: 1.6rem;
+  }
+
+  .subtitle {
+    font-size: 0.85rem;
+  }
+
+  .description {
+    font-size: 0.75rem;
+  }
+
+  .section-title {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-content {
+    gap: 0.5rem;
+  }
+
+  .entry {
+    gap: 0.3rem;
+  }
+
+  .entry-title {
+    font-size: 0.85rem;
+  }
+
+  .entry-list {
+    font-size: 0.75rem;
+  }
+
+  .entry-list li {
+    margin-bottom: 0.1rem;
+  }
+
+  .separator {
+    margin: 0.4rem 0;
+  }
+
+  .skill-badge, .badge {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.5rem;
+  }
+
+  .skills-group {
+    gap: 0.3rem;
+  }
+
+  .contact-info {
+    gap: 0.5rem;
+    font-size: 0.75rem;
+  }
+
   .footer {
-    margin-top: 1rem;
+    margin-top: 0.5rem;
+    font-size: 0.7rem;
   }
 
   .download-btn {
